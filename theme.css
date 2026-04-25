@@ -1,0 +1,52 @@
+/* code ke reusability badh jati hai agr hume pahle hi css varible define karde toh  */
+:root{
+    /* bg colors */
+     --bg-primary-color:rgb(32, 32, 32);
+     --bg-secondary-color:rgb(56, 55, 55);
+     --bg-active-color:#f0fffdab;
+     --bg-danger-color:rgba(255, 0, 0, 0.8);
+     --bg-success-color:rgba(0, 255, 0, 0.8);
+     /* text colors */
+     --text-primary-color:white;
+       --text-secondary-color:gray;
+       --text-tertiary-color:rgba(231, 236, 235, 0.669);
+         --text-active-color:rgba(231, 236, 235, 0.669);
+
+            /* border colors */
+            --border-primary-color:black;
+            --border-secondary-color:gray;
+            --border-active-color:rgba(231, 236, 235, 0.669);
+     /* padding by defautl 1rem=16px root em always depend font size and by default font size is 16px */
+        --padding-sm:0.5rem;
+        --padding-md:1rem;
+        --padding-lg:1.5rem;
+        --padding-xl:2rem;
+        --padding-2xl:3rem;
+        /* font  size */
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+         /* gutter basically gap hota hai items ke bichhe me flex me bhi use hot hai you can say gutter means gap between items or emlent  */
+         --gutter-sm:0.5rem;
+         --gutter-md:1rem;
+            --gutter-lg:1.5rem;
+            --gutter-xl:2rem;
+             --gutter-2xl:3rem;
+             /* margin */
+             --margin-sm:0.5rem;
+             --margin-md:1rem;
+             --margin-lg:1.5rem;
+             --margin-xl:2rem;
+             --margin-2xl:3rem;
+             /* font-size */
+             --font-size-sm:0.875rem;
+             --font-size-md:1rem;
+             --font-size-lg:1.125rem;
+             --font-size-xl:1.25rem;
+             --font-size-2xl:1.5rem;
+             /* border radius */
+                --border-radius-sm:0.2rem;
+                --border-radius-md:0.25rem;
+                --border-radius-lg:0.3rem;
+                --border-radius-xl:0.4rem;
+                --border-radius-2xl:0.5rem;
+   
+}
